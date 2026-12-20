@@ -1,0 +1,103 @@
+[
+  {
+    "id": "song-01",
+    "order": 1,
+    "language": "ml",
+    "placeholder": true,
+    "title": {
+      "ml": "[ഗാനത്തിന്റെ പേര്]",
+      "manglish": "[Gaanathinte peru]"
+    },
+    "sections": [
+      {
+        "type": "verse",
+        "number": 1,
+        "lyrics": {
+          "ml": ["[ഗാനവരികൾ ചേർക്കാനുണ്ട്]"],
+          "manglish": ["[Gaanavarikal cherkkaanundu]"]
+        }
+      },
+      {
+        "type": "chorus",
+        "lyrics": {
+          "ml": ["[ഗാനവരികൾ ചേർക്കാനുണ്ട്]"],
+          "manglish": ["[Gaanavarikal cherkkaanundu]"]
+        }
+      },
+      {
+        "type": "verse",
+        "number": 2,
+        "lyrics": {
+          "ml": ["[ഗാനവരികൾ ചേർക്കാനുണ്ട്]"],
+          "manglish": ["[Gaanavarikal cherkkaanundu]"]
+        }
+      }
+    ]
+  },
+  {
+    "id": "song-02",
+    "order": 2,
+    "language": "en",
+    "placeholder": true,
+    "title": {
+      "en": "[English song title]"
+    },
+    "sections": [
+      {
+        "type": "verse",
+        "number": 1,
+        "lyrics": {
+          "en": ["[English lyrics pending]"]
+        }
+      },
+      {
+        "type": "chorus",
+        "lyrics": {
+          "en": ["[English lyrics pending]"]
+        }
+      },
+      {
+        "type": "verse",
+        "number": 2,
+        "lyrics": {
+          "en": ["[English lyrics pending]"]
+        }
+      }
+    ]
+  },
+  {
+    "id": "song-03",
+    "order": 3,
+    "language": "ml",
+    "placeholder": true,
+    "title": {
+      "ml": "[ഗാനത്തിന്റെ പേര്]",
+      "manglish": "[Gaanathinte peru]"
+    },
+    "sections": [
+      {
+        "type": "verse",
+        "number": 1,
+        "lyrics": {
+          "ml": ["[ഗാനവരികൾ ചേർക്കാനുണ്ട്]"],
+          "manglish": ["[Gaanavarikal cherkkaanundu]"]
+        }
+      },
+      {
+        "type": "chorus",
+        "lyrics": {
+          "ml": ["[ഗാനവരികൾ ചേർക്കാനുണ്ട്]"],
+          "manglish": ["[Gaanavarikal cherkkaanundu]"]
+        }
+      },
+      {
+        "type": "verse",
+        "number": 2,
+        "lyrics": {
+          "ml": ["[ഗാനവരികൾ ചേർക്കാനുണ്ട്]"],
+          "manglish": ["[Gaanavarikal cherkkaanundu]"]
+        }
+      }
+    ]
+  }
+]
